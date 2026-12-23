@@ -25,7 +25,7 @@
 ## 📌 Projetos em destaque
 
 ### 🎓 [ELNY Educação](https://lellisjr88.github.io/)
-Conhecimento abre portas. E também pode ser grátis. Portal de estudo gratuito, sem cadastro, que reúne os apps abaixo. ([código](https://github.com/lellisjr88/lellisjr88.github.io))
+Conhecimento abre portas. E o melhor: pode ser gratuito. Portal de estudo gratuito, sem cadastro, que reúne os apps abaixo. ([código](https://github.com/lellisjr88/lellisjr88.github.io))
 
 ### ➗ [ELNY Matemática](https://lellisjr88.github.io/tabuada/)
 Exercícios gerados pelo código, com correção passo a passo. Já tem 4 módulos: operações básicas (com treino de tabuada), divisibilidade e frações, proporção e porcentagem, potências e raízes. ([código](https://github.com/lellisjr88/tabuada))
