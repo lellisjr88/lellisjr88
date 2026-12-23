@@ -12,9 +12,7 @@
 - HTML5
 - CSS3
 - JavaScript
-- React
 - Git e GitHub
-- APIs REST
 - Responsividade
 - UI/UX
 
