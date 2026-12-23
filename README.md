@@ -6,7 +6,6 @@
 - 📚 Pós-graduado em Tecnologias Aplicadas à Educação  
 - 💻 Desenvolvedor Front-End em constante evolução  
 - 🏛️ Atuação profissional no setor público com experiência em licitações e processos administrativos  
-- 🚀 Estudando React, APIs REST, redes e segurança da informação
 
 ## 💻 Tecnologias
 
@@ -21,9 +20,6 @@
 
 ## 📚 Atualmente estudando
 
-- React
-- TypeScript
-- Tailwind CSS
 - Redes de Computadores
 - Segurança da Informação
 
