@@ -28,10 +28,10 @@
 Conhecimento abre portas. E o melhor: pode ser gratuito. Portal de estudo gratuito, sem cadastro, que reúne os apps abaixo. ([código](https://github.com/lellisjr88/lellisjr88.github.io))
 
 ### ➗ [ELNY Matemática](https://lellisjr88.github.io/tabuada/)
-Exercícios gerados pelo código, com correção passo a passo. Já tem 4 módulos: operações básicas (com treino de tabuada), divisibilidade e frações, proporção e porcentagem, potências e raízes. ([código](https://github.com/lellisjr88/tabuada))
+Exercícios gerados pelo código, com correção passo a passo. Já tem 5 módulos: operações básicas (com treino de tabuada), divisibilidade e frações, proporção e porcentagem, potências e raízes, álgebra. ([código](https://github.com/lellisjr88/tabuada))
 
 ### 🖥️ [ELNY Informática](https://lellisjr88.github.io/informatica/)
-Informática e TI do básico ao avançado, com recursos interativos, simulado e revisão dos erros. Já tem 3 módulos: fundamentos da computação, hardware, energia e Windows. ([código](https://github.com/lellisjr88/informatica))
+Informática e TI do básico ao avançado, com recursos interativos, simulado e revisão dos erros. Já tem 5 módulos: fundamentos da computação, hardware, energia e Windows, fundamentos de redes, protocolos, IPv4 e sub-redes. ([código](https://github.com/lellisjr88/informatica))
 
 Os três são feitos em HTML, CSS e JavaScript puro.
 
