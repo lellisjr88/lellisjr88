@@ -33,7 +33,10 @@ Exercícios gerados pelo código, com correção passo a passo. Já tem 5 módul
 ### 🖥️ [ELNY Informática](https://lellisjr88.github.io/informatica/)
 Informática e TI do básico ao avançado, com recursos interativos, simulado e revisão dos erros. Já tem 5 módulos: fundamentos da computação, hardware, energia e Windows, fundamentos de redes, protocolos, IPv4 e sub-redes. ([código](https://github.com/lellisjr88/informatica))
 
-Os três são feitos em HTML, CSS e JavaScript puro.
+### ✍️ [ELNY Português](https://lellisjr88.github.io/portugues/)
+Português do começo, com exemplos do dia a dia, recursos interativos e correção explicada. Já tem 1 módulo: fonologia (sons, sílabas, ortografia, porquês, acentuação e hífen). ([código](https://github.com/lellisjr88/portugues))
+
+Todos são feitos em HTML, CSS e JavaScript puro.
 
 ## 📫 Contato
 
