@@ -27,8 +27,8 @@
 ### 🎓 [ELNY Educação](https://elnyeducacao.com.br/)
 Conhecimento abre portas. E o melhor: pode ser gratuito. Portal de estudo gratuito, sem cadastro, que reúne os apps abaixo. ([código](https://github.com/lellisjr88/lellisjr88.github.io))
 
-### ➗ [ELNY Matemática](https://elnyeducacao.com.br/tabuada/)
-Exercícios gerados pelo código, com correção passo a passo. Já tem 5 módulos: operações básicas (com treino de tabuada), divisibilidade e frações, proporção e porcentagem, potências e raízes, álgebra. ([código](https://github.com/lellisjr88/tabuada))
+### ➗ [ELNY Matemática](https://elnyeducacao.com.br/matematica/)
+Exercícios gerados pelo código, com correção passo a passo. Já tem 5 módulos: operações básicas (com treino de tabuada), divisibilidade e frações, proporção e porcentagem, potências e raízes, álgebra. ([código](https://github.com/lellisjr88/matematica))
 
 ### 🖥️ [ELNY Informática](https://elnyeducacao.com.br/informatica/)
 Informática e TI do básico ao avançado, com recursos interativos, simulado e revisão dos erros. Já tem 5 módulos: fundamentos da computação, hardware, energia e Windows, fundamentos de redes, protocolos, IPv4 e sub-redes. ([código](https://github.com/lellisjr88/informatica))
