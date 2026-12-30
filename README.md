@@ -34,7 +34,7 @@ Exercícios gerados pelo código, com correção passo a passo. Já tem 5 módul
 Informática e TI do básico ao avançado, com recursos interativos, simulado e revisão dos erros. Já tem 5 módulos: fundamentos da computação, hardware, energia e Windows, fundamentos de redes, protocolos, IPv4 e sub-redes. ([código](https://github.com/lellisjr88/informatica))
 
 ### ✍️ [ELNY Português](https://elnyeducacao.com.br/portugues/)
-Português do começo, com exemplos do dia a dia, recursos interativos e correção explicada. Já tem fonologia (sons, sílabas, ortografia, porquês, acentuação e hífen) e as duas primeiras partes de morfologia (formação de palavras, dez classes, substantivo, adjetivo, pronome, artigo, numeral, advérbio, preposição e conjunção). ([código](https://github.com/lellisjr88/portugues))
+Português do começo, com exemplos do dia a dia, recursos interativos e correção explicada. Já tem fonologia (sons, sílabas, ortografia, porquês, acentuação e hífen) e morfologia completa (formação de palavras e as dez classes, com verbo em cinco aulas, vozes verbais e revisão). ([código](https://github.com/lellisjr88/portugues))
 
 Todos são feitos em HTML, CSS e JavaScript puro.
 
